@@ -1,0 +1,11 @@
+[functions.send-support-alert]
+verify_jwt = false
+
+[functions.paystack-verify]
+verify_jwt = false
+
+[functions.paystack-webhook]
+verify_jwt = false
+
+[functions.cleanup-stuck-signups]
+verify_jwt = false

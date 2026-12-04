@@ -1,0 +1,21 @@
+{
+  "projectId": "72296371",
+  "functions": {
+    "send-support-alert": {
+      "hasChanged": false,
+      "hash": "2227939b12e22f4cad40f1b3b321d8195e595d2c3f9ef06366284be54938b500"
+    },
+    "cleanup-stuck-signups": {
+      "hasChanged": false,
+      "hash": "0a024f541fcc55049661e16bf9529ee24927aca58965016dd1b8fcb34108c519"
+    },
+    "paystack-verify": {
+      "hasChanged": false,
+      "hash": "ced0473ad42a01425fadf0b367965ba89ece4b8b8a9fae8ccaf324c2cba8aca6"
+    },
+    "paystack-webhook": {
+      "hasChanged": false,
+      "hash": "d40e5590ce8fb6abf2a938b14cf8f56b85e98e1fad9e6c153154dad1644b9f89"
+    }
+  }
+}
